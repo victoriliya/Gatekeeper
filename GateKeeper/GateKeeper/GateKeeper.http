@@ -1,0 +1,6 @@
+@GateKeeper_HostAddress = http://localhost:5189
+
+GET {{GateKeeper_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
